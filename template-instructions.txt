@@ -1,0 +1,17 @@
+Template reference: https://safetpojskic.netlify.app/
+
+Instructions for rebuild:
+- Use the layout, navigation, and section structure from the reference template.
+- Keep all your content: name, profile image, about, stats, projects, contact info, and social links.
+- Use modern, clean, and responsive design as in the reference.
+- Do NOT copy any content, images, or branding from the reference site—only the layout and style.
+- Use your colors and branding where appropriate.
+- Hero section: Large name/title, subtitle, profile image in circle with glow, buttons, and stats.
+- About section: Your about text and stats.
+- Projects section: Your projects, styled as cards.
+- Contact section: Your contact info and form.
+- Footer: Your branding and links.
+- Navigation: Sticky top nav, smooth scroll.
+- Responsive: Mobile-friendly, clean spacing.
+
+Next step: Update index.html and style.css to match this template structure.

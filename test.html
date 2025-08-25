@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Test</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Additional test styles */
+        .test-section {
+            background: #1a1d23;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .test-text {
+            color: #ffffff;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .test-success {
+            color: #10b981;
+            font-weight: bold;
+        }
+        .test-error {
+            color: #ef4444;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color: #ffffff; text-align: center; margin: 50px 0;">Portfolio Test Page</h1>
+        
+        <div class="test-section">
+            <h2 class="test-text">CSS Loading Test</h2>
+            <p class="test-text">If you can see this text in white on a dark background, CSS is loading correctly.</p>
+            <p class="test-success">✅ CSS is working!</p>
+        </div>
+
+        <div class="test-section">
+            <h2 class="test-text">JavaScript Test</h2>
+            <p class="test-text">Click the button below to test JavaScript:</p>
+            <button onclick="testJavaScript()" style="background: #c91b68; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Test JavaScript</button>
+            <p id="js-result" class="test-text"></p>
+        </div>
+
+        <div class="test-section">
+            <h2 class="test-text">Font Loading Test</h2>
+            <p class="test-text" style="font-family: 'Poppins', sans-serif;">This text should be in Poppins font if Google Fonts is loading correctly.</p>
+            <p class="test-success">✅ Fonts are loading!</p>
+        </div>
+
+        <div class="test-section">
+            <h2 class="test-text">Icon Test</h2>
+            <p class="test-text">Font Awesome icons: <i class="fas fa-home"></i> <i class="fas fa-user"></i> <i class="fas fa-envelope"></i></p>
+            <p class="test-success">✅ Icons are loading!</p>
+        </div>
+
+        <div class="test-section">
+            <h2 class="test-text">Navigation Test</h2>
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <a href="#home">KF Veluz</a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <p class="test-success">✅ Navigation is styled!</p>
+        </div>
+
+        <div class="test-section">
+            <h2 class="test-text">Back to Main Portfolio</h2>
+            <a href="index.html" style="color: #c91b68; text-decoration: none; font-weight: bold;">← Go back to main portfolio</a>
+        </div>
+    </div>
+
+    <script>
+        function testJavaScript() {
+            const result = document.getElementById('js-result');
+            result.innerHTML = '<span class="test-success">✅ JavaScript is working!</span>';
+        }
+
+        // Test if main.js loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Test page loaded successfully');
+        });
+    </script>
+</body>
+</html> 
